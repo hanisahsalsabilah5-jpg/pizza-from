@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pemesanan pizza</title>
+    <link rel="shortcut icon" href="pizza.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <h1>pesanan pizza</h1>
+        <p><i>Pizza lezat, cepat sampai ke rumah anda</i></p>
+        <nav>
+            <a href="#menu">Lihat menu</a>
+            <a href="#pesan">pesan sekarang</a>
+            <a href="#pesan">kontak menu</a>
+        </nav>
+        <hr>
+     </header>
+     <!-- gambar promosi -->
+      <section>
+        <h2>Promo bulan ini</h2>
+        <img src="Pizzzzzzzaaaaa.jpg" alt="Promosi pizza" width="300">
+        <p><mark>Diskon 30%</mark> untuk semua pizza ukuran besar </p>
+        </ul>
+
+      </section>
+      <section id="menu"> 
+        <h2>Menu Pizza</h2>
+        <table border="1">
+        <thead>
+            <tr>
+            <th>Nama</th>
+            <th>Ukuran</th>
+            <th>Harga</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Pepperoni</td>
+                <td>Kecil</td>
+                <td>Rp 35.000</td>
+            </tr>
+            <tr>
+                <td>Vegetarian</td>
+                <td>sedang</td>
+                <td>Rp.50.000</td>
+            </tr>
+            <tr>
+                <td>BBQ Chicken</td>
+                <td>Besar</td>
+                <td>Rp.70.000</td>
+            </tr>
+        </tbody>
+        </table>
+      </section>
+
+       <section id="order">
+        <h2>Formula Pemesanan</h2>
+        <form action="#" method="post">
+            <label for="Nama">Nama Anda:</label><br>
+            <input type="text" id="nama" name="email" placeholder="Masukan nama lengkap" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <select name="ukuran" id="ukuran">
+                <option value="kecil">kecil</option>
+                <option value="sedang">sedang</option>
+                <option value="besar">besar</option>
+            </select><br><br>
+
+        <label>Pilihan Topping:</label><br>
+        <input type="checkbox" name="topping" value="keju"> keju
+        <input type="checkbox" name="topping" value="jamur"> jamur
+        <input type="checkbox" name="topping" value="daging"> Daging<br><br>
+
+        <label>Pilihan Jenis Pizza</label><br>
+        <input type="radio" name="jenis" value="Pepperoni"> Papperion
+        <input type="radio" name="jenis" value="Vegetarian"> Vegetarian
+        <input type="radio" name="jenis" value="BBQ Chicken"> BBQ Chicken
+
+        <label for="catatan"> catatan tambahan: </label><br>
+        <textarea name="catatan" id="catatan" rows="4" cols="30" placeholder="tanpa sambal"></textarea><br><br>
+
+        <button type="submit">Pesan Sekarang</button>
+    </form>
+    </section>
+    <section id="contact">
+        <h2>Kontak Kami</h2>
+        <P>JL. kapten ud. Sunaryo No.10, Jambi</P>
+        <p> <b>0823-6543-0095</b></p>
+        <p>Email: <a href="milto: info@pizzakece.com">Info@pizzakece.com</a></p>
+    </section>
+    <footer>
+        <hr>
+        <p><small>&copy; 2025 pizza kece, All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
